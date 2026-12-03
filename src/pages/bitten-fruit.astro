@@ -30,10 +30,10 @@ const FEATURES = t.bittenFruit.features;
             <h1>Bitten Fruit</h1>
             <p class="edition-lead">{t.bittenFruit.lead}</p>
             <div class="edition-actions">
-                <a class="btn btn-primary" href={BITTEN_FRUIT_URL}>
+                <a class="btn btn-primary" href={BITTEN_FRUIT_URL} data-ev="app_open" data-ev-m="Bitten Fruit">
                     {t.bittenFruit.primary}
                 </a>
-                <a class="btn btn-secondary" href="https://downloads-os.inled.es">
+                <a class="btn btn-secondary" href="https://downloads-os.inled.es" data-ev="download" data-ev-m="Bitten Fruit">
                     {t.bittenFruit.secondary}
                 </a>
             </div>
@@ -65,22 +65,22 @@ const FEATURES = t.bittenFruit.features;
             <h2 id="more-title">{t.bittenFruit.moreTitle}</h2>
             <ul class="edition-links">
                 <li>
-                    <a href={BITTEN_FRUIT_URL}>
+                    <a href={BITTEN_FRUIT_URL} data-ev="app_open" data-ev-m="Bitten Fruit">
                         {t.bittenFruit.links.site}
                     </a>
                 </li>
                 <li>
-                    <a href="https://help.inled.es/docs/pulsar-os/">
+                    <a href="https://help.inled.es/docs/pulsar-os/" data-ev="docs_open">
                         {t.bittenFruit.links.docs}
                     </a>
                 </li>
                 <li>
-                    <a href="https://downloads-os.inled.es">
+                    <a href="https://downloads-os.inled.es" data-ev="download" data-ev-m="Bitten Fruit">
                         {t.bittenFruit.links.downloads}
                     </a>
                 </li>
                 <li>
-                    <a href="https://github.com/Inled-Pulsar-OS">
+                    <a href="https://github.com/Inled-Pulsar-OS" data-ev="github_open">
                         {t.bittenFruit.links.github}
                     </a>
                 </li>
@@ -89,7 +89,7 @@ const FEATURES = t.bittenFruit.features;
 
         <div class="edition-cta">
             <p>{t.bittenFruit.ctaBody}</p>
-            <a class="btn btn-primary" href={BITTEN_FRUIT_URL}>
+            <a class="btn btn-primary" href={BITTEN_FRUIT_URL} data-ev="app_open" data-ev-m="Bitten Fruit">
                 {t.bittenFruit.ctaButton}
             </a>
         </div>

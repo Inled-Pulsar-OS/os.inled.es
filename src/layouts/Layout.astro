@@ -235,16 +235,18 @@ const DOWNLOADS = downloadAvailability();
                 </a>
 
                 <nav class="nav-links" aria-label={t.chrome.nav.primary}>
-                    <a class="nav-link" href={localizePath("/bitten-fruit", locale)}>{t.chrome.nav.bittenFruit}</a>
+                    <a class="nav-link" href={localizePath("/bitten-fruit", locale)} data-ev="app_open" data-ev-m="Bitten Fruit">{t.chrome.nav.bittenFruit}</a>
                     <a
                         class="nav-link"
                         href="https://help.inled.es/docs/pulsar-os/"
+                        data-ev="docs_open"
                         >{t.chrome.nav.docs}</a
                     >
                     <a class="nav-link" href="https://downloads-os.inled.es"
+                        data-ev="download"
                         >{t.chrome.nav.downloads}</a
                     >
-                    <a class="nav-link" href={localizePath("/resources", locale)}>{t.chrome.nav.resources}</a>
+                    <a class="nav-link" href={localizePath("/resources", locale)} data-ev="page_open" data-ev-m="resources">{t.chrome.nav.resources}</a>
                 </nav>
 
                 <div class="header-actions">
@@ -299,6 +301,7 @@ const DOWNLOADS = downloadAvailability();
 
                         <a
                             href="https://link.inled.es/discord"
+                            data-ev="discord_join"
                             class="btn btn-primary btn-nav-download"
                             >{t.chrome.nav.discord}</a
                         >
@@ -328,20 +331,23 @@ const DOWNLOADS = downloadAvailability();
                     </a>
                 </div>
                 <nav class="footer-right" aria-label={t.chrome.footer.aria}>
-                    <a href={localizePath("/bitten-fruit", locale)} class="footer-link">{t.chrome.nav.bittenFruit}</a>
+                    <a href={localizePath("/bitten-fruit", locale)} class="footer-link" data-ev="app_open" data-ev-m="Bitten Fruit">{t.chrome.nav.bittenFruit}</a>
                     <a
                         href="https://help.inled.es/docs/pulsar-os/"
-                        class="footer-link">{t.chrome.nav.docs}</a
+                        class="footer-link"
+                        data-ev="docs_open">{t.chrome.nav.docs}</a
                     >
                     <a
                         href="https://downloads-os.inled.es"
-                        class="footer-link">{t.chrome.nav.downloads}</a
+                        class="footer-link"
+                        data-ev="download">{t.chrome.nav.downloads}</a
                     >
-                    <a href={localizePath("/resources", locale)} class="footer-link">{t.chrome.nav.resources}</a>
+                    <a href={localizePath("/resources", locale)} class="footer-link" data-ev="page_open" data-ev-m="resources">{t.chrome.nav.resources}</a>
                     <a
                         href="https://github.com/Inled-Pulsar-OS"
                         target="_blank"
                         rel="noopener noreferrer"
+                        data-ev="github_open"
                         class="footer-link">GitHub</a
                     >
                     <div
@@ -376,6 +382,7 @@ const DOWNLOADS = downloadAvailability();
                                 href="https://link.inled.es/discord"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                data-ev="discord_join"
                                 class="nav-dropdown-link social-link"
                             >
                                 <i class="fa-brands fa-discord" aria-hidden="true"></i>
@@ -385,6 +392,7 @@ const DOWNLOADS = downloadAvailability();
                                 href="https://matrix.to/#/!POXBFohLnmrKwRBxTi:matrix.org?via=matrix.org"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                data-ev="matrix_join"
                                 class="nav-dropdown-link social-link"
                             >
                                 <svg
@@ -405,10 +413,31 @@ const DOWNLOADS = downloadAvailability();
                                 href="https://link.inled.es/telegram"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                data-ev="telegram_join"
                                 class="nav-dropdown-link social-link"
                             >
                                 <i class="fa-brands fa-telegram" aria-hidden="true"></i>
                                 Telegram
+                            </a>
+                            <a
+                                href="https://link.inled.es/reddit"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-ev="reddit_open"
+                                class="nav-dropdown-link social-link"
+                            >
+                                <i class="fa-brands fa-reddit" aria-hidden="true"></i>
+                                Reddit
+                            </a>
+                            <a
+                                href="https://link.inled.es/yt"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                data-ev="youtube_open"
+                                class="nav-dropdown-link social-link"
+                            >
+                                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+                                YouTube
                             </a>
                         </div>
                     </div>

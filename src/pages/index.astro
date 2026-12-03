@@ -62,21 +62,25 @@ const SECTIONS = [
         name: t.chrome.nav.bittenFruit,
         desc: t.index.sections.bitten,
         href: localizePath("/bitten-fruit", locale),
+        ev: "app_open",
     },
     {
         name: t.chrome.nav.docs,
         desc: t.index.sections.docs,
         href: "https://help.inled.es/docs/pulsar-os/",
+        ev: "docs_open",
     },
     {
         name: t.chrome.nav.downloads,
         desc: t.index.sections.downloads,
         href: "https://downloads-os.inled.es",
+        ev: "download",
     },
     {
         name: t.chrome.nav.resources,
         desc: t.index.sections.resources,
         href: localizePath("/resources", locale),
+        ev: "page_open",
     },
 ];
 ---
@@ -92,7 +96,7 @@ const SECTIONS = [
         <ul class="editions">
             {AVAILABLE.map((edition) => (
                 <li class="edition">
-                    <a class="edition-card" href={edition.href}>
+                    <a class="edition-card" href={edition.href} data-ev="download" data-ev-m={edition.name}>
                         <img
                             src={edition.logo}
                             alt=""
@@ -131,7 +135,7 @@ const SECTIONS = [
             <ul class="editions">
                 {APPS.map((edition) => (
                     <li class="edition">
-                        <a class="edition-card" href={edition.href}>
+                        <a class="edition-card" href={edition.href} data-ev="app_open" data-ev-m={edition.name}>
                             <img
                                 src={edition.logo}
                                 alt=""
@@ -196,7 +200,7 @@ const SECTIONS = [
             <ul class="site-links">
                 {SECTIONS.map((section) => (
                     <li>
-                        <a class="site-link" href={section.href}>
+                        <a class="site-link" href={section.href} data-ev={section.ev} data-ev-m={section.name}>
                             <span class="site-link-name">{section.name}</span>
                             <span class="site-link-desc">{section.desc}</span>
                         </a>

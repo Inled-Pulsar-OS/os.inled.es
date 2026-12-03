@@ -120,6 +120,7 @@ const DEMOS = [
                     href="https://link.inled.es/discord"
                     target="_blank"
                     rel="noopener noreferrer"
+                    data-ev="discord_join"
                     class="btn btn-primary resources-share-btn">{t.resources.shareBtn}</a
                 >
             </div>
@@ -141,6 +142,8 @@ const DEMOS = [
                             href={assetPage(logo.file)}
                             target="_blank"
                             rel="noopener noreferrer"
+                            data-ev="presskit_open"
+                            data-ev-m={logo.name}
                         >
                             <img
                                 src={logo.thumb}
@@ -158,13 +161,17 @@ const DEMOS = [
                                     class="btn btn-primary res-btn"
                                     href={assetPage(logo.file)}
                                     target="_blank"
-                                    rel="noopener noreferrer">{t.resources.open}</a
+                                    rel="noopener noreferrer"
+                                    data-ev="presskit_open"
+                                    data-ev-m={logo.name}>{t.resources.open}</a
                                 >
                                 <a
                                     class="res-btn res-btn-ghost"
                                     href={assetFile(logo.file)}
                                     target="_blank"
                                     rel="noopener noreferrer"
+                                    data-ev="presskit_download"
+                                    data-ev-m={logo.name}
                                     >{t.resources.download}</a
                                 >
                             </div>
@@ -190,6 +197,8 @@ const DEMOS = [
                             href={assetPage(demo.file)}
                             target="_blank"
                             rel="noopener noreferrer"
+                            data-ev="presskit_open"
+                            data-ev-m={demo.title}
                         >
                             <img
                                 src={demo.thumb}
@@ -219,6 +228,8 @@ const DEMOS = [
                                 href={assetFile(demo.file)}
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                data-ev="presskit_download"
+                                data-ev-m={demo.title}
                                 >{t.resources.mp4}</a
                             >
                         </div>
@@ -232,7 +243,7 @@ const DEMOS = [
         <div class="container">
             <p>
                 {t.resources.moreBefore}
-                <a href="https://hosted.inled.es/" target="_blank" rel="noopener noreferrer"
+                <a href="https://hosted.inled.es/" target="_blank" rel="noopener noreferrer" data-ev="presskit_open" data-ev-m="hosted"
                     >hosted.inled.es</a
                 >
                 {t.resources.moreAfter}
